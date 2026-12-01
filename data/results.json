@@ -1273,6 +1273,21 @@
    "state": "applied",
    "winner": "home"
   },
+  "255d33da-eb2b-4287-b283-1408ec45e8a1": {
+   "awayMp": "f31094de-c359-4f4f-b78a-08560bd3f364",
+   "awayScore": 59,
+   "date": "2026-11-28",
+   "forfeit": false,
+   "gameId": "tn26-mx110",
+   "gameType": "tournament",
+   "homeMp": "bee5d75e-2150-4d46-a962-68dc552f90b1",
+   "homeScore": 65,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "25fa013e-d3b8-46d2-b563-82cc41de5e9d": {
    "awayMp": "9a412317-ef97-4be1-846d-5210925d2865",
    "awayScore": 43,
