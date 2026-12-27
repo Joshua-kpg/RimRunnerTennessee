@@ -21807,6 +21807,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "c6f613aa-8c73-4e01-bf94-956b73405097": {
+   "awayMp": "5e6f156f-ae2b-40f7-8013-16e11b027fe5",
+   "awayScore": 82,
+   "date": "2026-12-26",
+   "forfeit": false,
+   "gameId": "tn26-mx308",
+   "gameType": "tournament",
+   "homeMp": "4843439c-0c1d-4a01-837b-6b187e5f819d",
+   "homeScore": 61,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "c7ab3944-ac54-4b9e-94d9-cb145bcd9e97": {
    "awayMp": "faa56ce4-14ee-45a9-a00e-dfd4dfa7c35e",
    "awayScore": 62,
